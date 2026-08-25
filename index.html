@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carros Kaczorowski</title>
+ 
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        function like(id){
+            let contador = document.getElementById("like"+id);
+            contador.innerHTML = parseInt(contador.innerHTML) + 1;
+        }
+
+        function deslike(id){
+            let contador = document.getElementById("deslike"+id);
+            contador.innerHTML = parseInt(contador.innerHTML) + 1;
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>Carros Kaczorowski</h1>
+    <p>Vou compartilhar notícias e vendas de veículos!</p>
+</header>
+
+<main>
+
+<h2>Boas-vindas ao meu blog!</h2>
+
+<p>Aqui vou compartilhar curiosidades sobre alguns carros famosos.</p>
+
+<p><strong>Por: Kauã Kaczorowski</strong></p>
+
+<div class="carro">
+    <img src="https://live.staticflickr.com/7563/15302357324_8f1e8f0fc9_b.jpg" alt="Chevrolet Impala">
+    
+    <h3>Chevrolet Impala 1967</h3>
+    
+    <p>
+        O <strong>Chevrolet Impala 1967</strong> é um carro clássico americano
+        conhecido pelo design elegante, motores V8 potentes e pela participação
+        na série <strong>Supernatural</strong>. É um dos modelos mais desejados
+        por colecionadores.
+    </p>
+
+    <div class="botoes">
+        <button class="like" onclick="like(1)">👍 Like (<span id="like1">0</span>)</button>
+        <button class="deslike" onclick="deslike(1)">👎 Deslike (<span id="deslike1">0</span>)</button>
+    </div>
+</div>
+
+<div class="carro">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRykCW63kLyGObmb-KMfjV1upU2fl99EKJj7yrPVeIjpP4yMeAq4FQhHQg&s=10" alt="Chevrolet Opala">
+    
+    <h3>Chevrolet Opala</h3>
+    
+    <p>
+        O <strong>Chevrolet Opala</strong> foi produzido no Brasil entre 1968 e
+        1992. Ficou famoso pelo conforto, desempenho e pelos motores de 4 e 6
+        cilindros, tornando-se um dos maiores clássicos nacionais.
+    </p>
+
+    <div class="botoes">
+        <button class="like" onclick="like(2)">👍 Like (<span id="like2">0</span>)</button>
+        <button class="deslike" onclick="deslike(2)">👎 Deslike (<span id="deslike2">0</span>)</button>
+    </div>
+</div>
+
+<div class="carro">
+    <img src="https://i.pinimg.com/736x/c0/f1/2c/c0f12ca8bb514e67319b97b124c1baa3.jpg" alt="Chevrolet Astra">
+    
+    <h3>Chevrolet Astra</h3>
+    
+    <p>
+        O <strong>Chevrolet Astra</strong> foi um dos carros mais populares da
+        Chevrolet no Brasil. Seu motor 2.0 oferecia bom desempenho, sendo muito
+        apreciado pelos apaixonados por carros.
+    </p>
+
+    <div class="botoes">
+        <button class="like" onclick="like(3)">👍 Like (<span id="like3">0</span>)</button>
+        <button class="deslike" onclick="deslike(3)">👎 Deslike (<span id="deslike3">0</span>)</button>
+    </div>
+</div>
+
+</main>
+
+<footer>
+    © 2026 - Carros Kaczorowski
+</footer>
+
+</body>
+</html>
